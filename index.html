@@ -45,5 +45,27 @@ document.getElementById('result').innerText=
 name+' शुरू हुआ! मजे से खेलें 🎮';
 }
 </script>
+<div class="profile">
+  <h2>🔐 9xrun Login / Register</h2>
+  <input id="username" type="text" placeholder="अपना नाम लिखें">
+  <br><br>
+  <input id="mobile" type="tel" placeholder="मोबाइल नंबर">
+  <br><br>
+  <button onclick="registerUser()">Register</button>
+  <p id="loginResult"></p>
+</div>
+
+<script>
+function registerUser(){
+  const name=document.getElementById('username').value.trim();
+  const mobile=document.getElementById('mobile').value.trim();
+  if(!name || !/^[0-9]{10}$/.test(mobile)){
+    document.getElementById('loginResult').innerText='सही नाम और 10 अंकों का मोबाइल नंबर डालें';
+    return;
+  }
+  document.getElementById('loginResult').innerText='Demo Registration सफल! असली अकाउंट अभी सक्रिय नहीं है।';
+}
+</script>
+
 </body>
 </html>
