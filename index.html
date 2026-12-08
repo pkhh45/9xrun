@@ -68,4 +68,24 @@ function registerUser(){
 </script>
 
 </body>
+<div id="loginBox" class="profile">
+  <h2>🔐 Welcome to 9xrun</h2>
+  <input id="userName" placeholder="अपना नाम लिखें">
+  <br><br>
+  <button onclick="loginDemo()">Login / Register</button>
+  <p id="loginMessage"></p>
+</div>
+
+<script>
+function loginDemo(){
+  let name=document.getElementById("userName").value.trim();
+  if(!name){
+    document.getElementById("loginMessage").innerText="अपना नाम लिखें";
+    return;
+  }
+  document.getElementById("loginMessage").innerText="स्वागत है "+name;
+  document.getElementById("loginBox").style.display="none";
+}
+</script>
+
 </html>
