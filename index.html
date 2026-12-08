@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9xrun</title>
+<style>
+body{margin:0;background:#06454b;color:white;font-family:Arial}
+header{background:#43bb91;padding:20px;font-size:26px;font-weight:bold}
+.profile{padding:18px;background:#075b60}
+h2{padding:10px}
+.games{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:12px}
+.game{padding:35px 8px;text-align:center;border-radius:15px;font-size:20px;font-weight:bold;background:linear-gradient(140deg,#f6a22e,#d72b80)}
+button{padding:12px;background:#18d5df;border:0;border-radius:8px;font-weight:bold}
+.notice{padding:15px;background:#fff1c9;color:#563e00;margin:12px;border-radius:10px}
+</style>
+</head>
+<body>
+<header>⚡ 9xrun</header>
+<div class="profile">
+<h3>👤 Player Account</h3>
+<p>Player ID: 9XR10001</p>
+<p>🪙 Demo Coins: 1000</p>
+</div>
+<h2>🎮 All Games</h2>
+<div class="games">
+<div class="game" onclick="play('Lucky Spin')">🎡<br>Lucky Spin</div>
+<div class="game" onclick="play('Candy Baby')">🍬<br>Candy Baby</div>
+<div class="game" onclick="play('Happy Pig')">🐷<br>Happy Pig</div>
+<div class="game" onclick="play('Crazy 777')">7️⃣<br>Crazy 777</div>
+<div class="game" onclick="play('Golden Wheel')">🛞<br>Golden Wheel</div>
+<div class="game" onclick="play('Lion Dance')">🦁<br>Lion Dance</div>
+</div>
+<div class="notice">
+ये मुफ्त मनोरंजन गेम हैं। Demo Coins का कोई नकद मूल्य नहीं है।
+</div>
+<center>
+<h3 id="result">गेम चुनें</h3>
+<button onclick="play('Lucky Spin')">PLAY GAME</button>
+</center>
+<script>
+function play(name){
+document.getElementById('result').innerText=
+name+' शुरू हुआ! मजे से खेलें 🎮';
+}
+</script>
+</body>
+</html>
